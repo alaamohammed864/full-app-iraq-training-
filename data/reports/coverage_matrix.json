@@ -1,0 +1,1985 @@
+{
+  "generated_at": "2026-12-03T05:13:59.218950+00:00",
+  "rows": [
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "ARABIC",
+      "subject_ar": "اللغة العربية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 8,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2020,
+        2021,
+        2023,
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "BIOLOGY",
+      "subject_ar": "الأحياء",
+      "textbook_available": false,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 2,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2024
+      ],
+      "completeness_percent": 45,
+      "missing_data": [
+        "الكتاب المنهجي PDF",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "CHEMISTRY",
+      "subject_ar": "الكيمياء",
+      "textbook_available": false,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 4,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2024
+      ],
+      "completeness_percent": 45,
+      "missing_data": [
+        "الكتاب المنهجي PDF",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "COMPUTER",
+      "subject_ar": "الحاسوب",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 3,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "ENGLISH",
+      "subject_ar": "اللغة الإنكليزية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 10,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "FRENCH",
+      "subject_ar": "اللغة الفرنسية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": false,
+      "solutions_indexed": false,
+      "original_images_available": false,
+      "total_files_indexed": 1,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [],
+      "completeness_percent": 25,
+      "missing_data": [
+        "امتحانات مدرسية (شهرية/نصف سنة/نهائية)",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "ISLAMIC",
+      "subject_ar": "التربية الإسلامية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 6,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2023,
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "MATH",
+      "subject_ar": "الرياضيات",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 12,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "OTHER",
+      "subject_ar": "مواد أخرى",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 4,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2021
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "PHYSICS",
+      "subject_ar": "الفيزياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 3,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "SCIENCE",
+      "subject_ar": "العلوم",
+      "textbook_available": false,
+      "textbook_count": 0,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 4,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2020,
+        2023
+      ],
+      "completeness_percent": 45,
+      "missing_data": [
+        "الكتاب المنهجي PDF",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G01_INT",
+      "grade_ar": "الأول المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "SOCIAL",
+      "subject_ar": "الاجتماعيات",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 7,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G02_INT",
+      "grade_ar": "الثاني المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "ARABIC",
+      "subject_ar": "اللغة العربية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 9,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G02_INT",
+      "grade_ar": "الثاني المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "BIOLOGY",
+      "subject_ar": "الأحياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 2,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G02_INT",
+      "grade_ar": "الثاني المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "CHEMISTRY",
+      "subject_ar": "الكيمياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 4,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G02_INT",
+      "grade_ar": "الثاني المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "COMPUTER",
+      "subject_ar": "الحاسوب",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 4,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2023,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G02_INT",
+      "grade_ar": "الثاني المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "ENGLISH",
+      "subject_ar": "اللغة الإنكليزية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 8,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2020,
+        2023,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G02_INT",
+      "grade_ar": "الثاني المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "FRENCH",
+      "subject_ar": "اللغة الفرنسية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": false,
+      "solutions_indexed": false,
+      "original_images_available": false,
+      "total_files_indexed": 1,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [],
+      "completeness_percent": 25,
+      "missing_data": [
+        "امتحانات مدرسية (شهرية/نصف سنة/نهائية)",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G02_INT",
+      "grade_ar": "الثاني المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "ISLAMIC",
+      "subject_ar": "التربية الإسلامية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 5,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G02_INT",
+      "grade_ar": "الثاني المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "MATH",
+      "subject_ar": "الرياضيات",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 7,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G02_INT",
+      "grade_ar": "الثاني المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "PHYSICS",
+      "subject_ar": "الفيزياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 3,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G02_INT",
+      "grade_ar": "الثاني المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "SCIENCE",
+      "subject_ar": "العلوم",
+      "textbook_available": false,
+      "textbook_count": 0,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 3,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2023
+      ],
+      "completeness_percent": 45,
+      "missing_data": [
+        "الكتاب المنهجي PDF",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G02_INT",
+      "grade_ar": "الثاني المتوسط",
+      "is_ministerial_grade": false,
+      "subject_code": "SOCIAL",
+      "subject_ar": "الاجتماعيات",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 8,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G03_INT",
+      "grade_ar": "الثالث المتوسط",
+      "is_ministerial_grade": true,
+      "subject_code": "ARABIC",
+      "subject_ar": "اللغة العربية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 27,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2018, 2019, 2020]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G03_INT",
+      "grade_ar": "الثالث المتوسط",
+      "is_ministerial_grade": true,
+      "subject_code": "BIOLOGY",
+      "subject_ar": "الأحياء",
+      "textbook_available": false,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 67,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 45,
+      "missing_data": [
+        "الكتاب المنهجي PDF",
+        "أسئلة وزارية لبعض السنوات: [2020, 2021]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G03_INT",
+      "grade_ar": "الثالث المتوسط",
+      "is_ministerial_grade": true,
+      "subject_code": "CHEMISTRY",
+      "subject_ar": "الكيمياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 79,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2020]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G03_INT",
+      "grade_ar": "الثالث المتوسط",
+      "is_ministerial_grade": true,
+      "subject_code": "ENGLISH",
+      "subject_ar": "اللغة الإنكليزية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 75,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2017,
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2020]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G03_INT",
+      "grade_ar": "الثالث المتوسط",
+      "is_ministerial_grade": true,
+      "subject_code": "FRENCH",
+      "subject_ar": "اللغة الفرنسية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": false,
+      "solutions_indexed": false,
+      "original_images_available": false,
+      "total_files_indexed": 2,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [],
+      "completeness_percent": 25,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G03_INT",
+      "grade_ar": "الثالث المتوسط",
+      "is_ministerial_grade": true,
+      "subject_code": "HISTORY",
+      "subject_ar": "التاريخ",
+      "textbook_available": false,
+      "textbook_count": 0,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 1,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2021
+      ],
+      "completeness_percent": 35,
+      "missing_data": [
+        "الكتاب المنهجي PDF",
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G03_INT",
+      "grade_ar": "الثالث المتوسط",
+      "is_ministerial_grade": true,
+      "subject_code": "ISLAMIC",
+      "subject_ar": "التربية الإسلامية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 55,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2020, 2021]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G03_INT",
+      "grade_ar": "الثالث المتوسط",
+      "is_ministerial_grade": true,
+      "subject_code": "MATH",
+      "subject_ar": "الرياضيات",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 89,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2020]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G03_INT",
+      "grade_ar": "الثالث المتوسط",
+      "is_ministerial_grade": true,
+      "subject_code": "OTHER",
+      "subject_ar": "مواد أخرى",
+      "textbook_available": false,
+      "textbook_count": 0,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 3,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [],
+      "completeness_percent": 35,
+      "missing_data": [
+        "الكتاب المنهجي PDF",
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G03_INT",
+      "grade_ar": "الثالث المتوسط",
+      "is_ministerial_grade": true,
+      "subject_code": "PHYSICS",
+      "subject_ar": "الفيزياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 73,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2020]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G03_INT",
+      "grade_ar": "الثالث المتوسط",
+      "is_ministerial_grade": true,
+      "subject_code": "SOCIAL",
+      "subject_ar": "الاجتماعيات",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 36,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 60,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2018, 2019, 2020, 2021]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "ARABIC",
+      "subject_ar": "اللغة العربية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 8,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "BIOLOGY",
+      "subject_ar": "الأحياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 3,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "CHEMISTRY",
+      "subject_ar": "الكيمياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": false,
+      "solutions_indexed": false,
+      "original_images_available": false,
+      "total_files_indexed": 2,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [],
+      "completeness_percent": 25,
+      "missing_data": [
+        "امتحانات مدرسية (شهرية/نصف سنة/نهائية)",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "COMPUTER",
+      "subject_ar": "الحاسوب",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 7,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "ENGLISH",
+      "subject_ar": "اللغة الإنكليزية",
+      "textbook_available": true,
+      "textbook_count": 4,
+      "questions_available": false,
+      "solutions_indexed": false,
+      "original_images_available": false,
+      "total_files_indexed": 6,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [],
+      "completeness_percent": 25,
+      "missing_data": [
+        "امتحانات مدرسية (شهرية/نصف سنة/نهائية)",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "FRENCH",
+      "subject_ar": "اللغة الفرنسية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": false,
+      "solutions_indexed": false,
+      "original_images_available": false,
+      "total_files_indexed": 2,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [],
+      "completeness_percent": 25,
+      "missing_data": [
+        "امتحانات مدرسية (شهرية/نصف سنة/نهائية)",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "GEOGRAPHY",
+      "subject_ar": "الجغرافية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 3,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "HISTORY",
+      "subject_ar": "التاريخ",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 7,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "ISLAMIC",
+      "subject_ar": "التربية الإسلامية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 6,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2023,
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "KURDISH",
+      "subject_ar": "اللغة الكردية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": false,
+      "solutions_indexed": false,
+      "original_images_available": false,
+      "total_files_indexed": 4,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [],
+      "completeness_percent": 25,
+      "missing_data": [
+        "امتحانات مدرسية (شهرية/نصف سنة/نهائية)",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "MATH",
+      "subject_ar": "الرياضيات",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": false,
+      "solutions_indexed": false,
+      "original_images_available": false,
+      "total_files_indexed": 4,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [],
+      "completeness_percent": 25,
+      "missing_data": [
+        "امتحانات مدرسية (شهرية/نصف سنة/نهائية)",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "OTHER",
+      "subject_ar": "مواد أخرى",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 13,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2023
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G04_PRE",
+      "grade_ar": "الرابع الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "PHYSICS",
+      "subject_ar": "الفيزياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": false,
+      "solutions_indexed": false,
+      "original_images_available": false,
+      "total_files_indexed": 2,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [],
+      "completeness_percent": 25,
+      "missing_data": [
+        "امتحانات مدرسية (شهرية/نصف سنة/نهائية)",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "ARABIC",
+      "subject_ar": "اللغة العربية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 11,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "BIOLOGY",
+      "subject_ar": "الأحياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 8,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "CHEMISTRY",
+      "subject_ar": "الكيمياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 6,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "COMPUTER",
+      "subject_ar": "الحاسوب",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 7,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "ECONOMICS",
+      "subject_ar": "الاقتصاد",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 3,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "ENGLISH",
+      "subject_ar": "اللغة الإنكليزية",
+      "textbook_available": true,
+      "textbook_count": 4,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 11,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "FRENCH",
+      "subject_ar": "اللغة الفرنسية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": false,
+      "solutions_indexed": false,
+      "original_images_available": false,
+      "total_files_indexed": 2,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [],
+      "completeness_percent": 25,
+      "missing_data": [
+        "امتحانات مدرسية (شهرية/نصف سنة/نهائية)",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "GEOGRAPHY",
+      "subject_ar": "الجغرافية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 4,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "HISTORY",
+      "subject_ar": "التاريخ",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 6,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "ISLAMIC",
+      "subject_ar": "التربية الإسلامية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 7,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2023,
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "KURDISH",
+      "subject_ar": "اللغة الكردية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 6,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "MATH",
+      "subject_ar": "الرياضيات",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 8,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "OTHER",
+      "subject_ar": "مواد أخرى",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 17,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G05_PRE",
+      "grade_ar": "الخامس الإعدادي",
+      "is_ministerial_grade": false,
+      "subject_code": "PHYSICS",
+      "subject_ar": "الفيزياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 7,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "ARABIC",
+      "subject_ar": "اللغة العربية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 503,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "BIOLOGY",
+      "subject_ar": "الأحياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 105,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "CHEMISTRY",
+      "subject_ar": "الكيمياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 188,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "ECONOMICS",
+      "subject_ar": "الاقتصاد",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 28,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2024, 2025]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "ENGLISH",
+      "subject_ar": "اللغة الإنكليزية",
+      "textbook_available": true,
+      "textbook_count": 3,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 64,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "FRENCH",
+      "subject_ar": "اللغة الفرنسية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 75,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "GEOGRAPHY",
+      "subject_ar": "الجغرافية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 17,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2018, 2019, 2025]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "HISTORY",
+      "subject_ar": "التاريخ",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 18,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2018, 2019, 2025]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "ISLAMIC",
+      "subject_ar": "التربية الإسلامية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 119,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2021]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "MATH",
+      "subject_ar": "الرياضيات",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 211,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "OTHER",
+      "subject_ar": "مواد أخرى",
+      "textbook_available": false,
+      "textbook_count": 0,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 13,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2021
+      ],
+      "completeness_percent": 35,
+      "missing_data": [
+        "الكتاب المنهجي PDF",
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRE",
+      "grade_ar": "السادس الإعدادي",
+      "is_ministerial_grade": true,
+      "subject_code": "PHYSICS",
+      "subject_ar": "الفيزياء",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 183,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRI",
+      "grade_ar": "السادس الابتدائي",
+      "is_ministerial_grade": true,
+      "subject_code": "ARABIC",
+      "subject_ar": "اللغة العربية",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 36,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2020]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRI",
+      "grade_ar": "السادس الابتدائي",
+      "is_ministerial_grade": true,
+      "subject_code": "ENGLISH",
+      "subject_ar": "اللغة الإنكليزية",
+      "textbook_available": true,
+      "textbook_count": 3,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 43,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2020]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRI",
+      "grade_ar": "السادس الابتدائي",
+      "is_ministerial_grade": true,
+      "subject_code": "ISLAMIC",
+      "subject_ar": "التربية الإسلامية",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 27,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2018,
+        2019,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2020, 2021]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRI",
+      "grade_ar": "السادس الابتدائي",
+      "is_ministerial_grade": true,
+      "subject_code": "MATH",
+      "subject_ar": "الرياضيات",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 39,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2020]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRI",
+      "grade_ar": "السادس الابتدائي",
+      "is_ministerial_grade": true,
+      "subject_code": "SCIENCE",
+      "subject_ar": "العلوم",
+      "textbook_available": true,
+      "textbook_count": 2,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 31,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2020]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    },
+    {
+      "grade_code": "G06_PRI",
+      "grade_ar": "السادس الابتدائي",
+      "is_ministerial_grade": true,
+      "subject_code": "SOCIAL",
+      "subject_ar": "الاجتماعيات",
+      "textbook_available": true,
+      "textbook_count": 1,
+      "questions_available": true,
+      "solutions_indexed": false,
+      "original_images_available": true,
+      "total_files_indexed": 25,
+      "extracted_questions_count": 0,
+      "years_2016_2025_covered": [
+        2018,
+        2019,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "completeness_percent": 70,
+      "missing_data": [
+        "أسئلة وزارية لبعض السنوات: [2016, 2017, 2020, 2021]",
+        "أجوبة نموذجية موثقة",
+        "استخراج نصي OCR للأسئلة المصورة وتصنيفها كـ JSON"
+      ]
+    }
+  ]
+}

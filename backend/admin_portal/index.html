@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مركز إدارة منصة التعليم العراقية | Admin Control Center</title>
+  <link rel="stylesheet" href="/admin/styles.css">
+</head>
+<body>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Auth / First-Run Setup View -->
+  <main id="auth-screen" class="auth-shell">
+    <section class="auth-card">
+      <div class="auth-brand">
+        <div class="brand-badge">ع</div>
+        <div>
+          <h1>منصة التعليم العراقية</h1>
+          <p>مركز الإدارة والتحكم الشامل — لوحة الإدارة</p>
+        </div>
+      </div>
+
+      <div id="setup-notice" class="info-banner hidden">
+        لا يوجد حساب مدير عام مسجل حتى الآن. أنشئ حساب <strong>Super Admin</strong> الأول لتهيئة لوحة التحكم وحمايتها.
+      </div>
+
+      <form id="auth-form" class="form-stack">
+        <div id="setup-name-group" class="field-group hidden">
+          <label for="auth-name">الاسم الكامل للمدير</label>
+          <input id="auth-name" type="text" placeholder="مثال: د. أحمد العراقي" autocomplete="name">
+        </div>
+        <div class="field-group">
+          <label for="auth-email">البريد الإلكتروني الإداري</label>
+          <input id="auth-email" type="email" required placeholder="admin@iraqiedu.iq" autocomplete="email">
+        </div>
+        <div class="field-group">
+          <label for="auth-password">كلمة المرور (8 أحرف على الأقل)</label>
+          <input id="auth-password" type="password" required minlength="8" placeholder="••••••••" autocomplete="current-password">
+        </div>
+        <div id="auth-error" class="error-banner hidden"></div>
+        <button id="auth-submit-btn" type="submit" class="btn btn-primary btn-full">تسجيل الدخول</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Authenticated Admin Portal Shell -->
+  <div id="portal-shell" class="portal-shell hidden">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-badge">ع</div>
+        <div>
+          <div class="sidebar-title">إدارة المنصة</div>
+          <div class="sidebar-sub">IRAQI EDU ADMIN</div>
+        </div>
+        <button id="close-mobile-menu" class="icon-btn mobile-only" type="button" aria-label="إغلاق القائمة">✕</button>
+      </div>
+
+      <div class="admin-profile-pill">
+        <div id="admin-display-name" class="admin-name">المشرف</div>
+        <div id="admin-role-badge" class="role-badge">SUPER_ADMIN</div>
+      </div>
+
+      <nav id="sidebar-nav" class="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <button id="logout-btn" class="btn btn-outline btn-full" type="button">تسجيل الخروج</button>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-right">
+          <button id="open-mobile-menu" class="icon-btn mobile-only" type="button" aria-label="فتح القائمة">☰</button>
+          <div>
+            <h2 id="page-title">لوحة المعلومات</h2>
+            <p id="page-subtitle" class="muted">متابعة الإحصاءات والمحتوى والطلبة والاشتراكات</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button id="refresh-current-btn" class="btn btn-soft" type="button">تحديث البيانات</button>
+        </div>
+      </header>
+
+      <section id="workspace" class="workspace"></section>
+    </div>
+  </div>
+
+  <!-- Student Detail Modal -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modal-title">تفاصيل</h3>
+        <button id="modal-close-btn" class="icon-btn" type="button">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="/admin/app.js"></script>
+</body>
+</html>

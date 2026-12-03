@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-03T14:52:12.540456+00:00",
+  "batch": "BATCH_3",
+  "batch3_results": {
+    "remaining_textbooks_downloaded": 1,
+    "chapters_inserted_this_batch": 0,
+    "textbooks_nfkc_txt_files_ready": 62,
+    "exam_papers_downloaded_this_batch": 73,
+    "exam_pages_downloaded_this_batch": 220,
+    "mlazem_pdfs_downloaded_this_batch": 9,
+    "ocr_jobs_added_this_batch": 121,
+    "failures_logged": 13
+  },
+  "cumulative_archive_on_disk": {
+    "total_files_in_data_archive": 714,
+    "total_pdfs_in_data_archive": 98,
+    "total_images_in_data_archive": 616
+  },
+  "database_verified_counts": {
+    "textbooks_catalog_rows": 107,
+    "textbooks_verified_on_disk": 106,
+    "textbook_chapters_extracted": 298,
+    "exams_catalog_rows": 2517,
+    "ocr_jobs_total": 445,
+    "ocr_jobs_needs_review": 445,
+    "ocr_exams_linked": 173,
+    "questions_extracted": 0,
+    "answers_count": 0,
+    "questions_published": 0
+  }
+}

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">التعليم العراقي</string>
+    <string name="platform_title">منصة التعليم العراقية</string>
+    <string name="platform_slogan">نجاحك هو نجاحنا • من السادس الابتدائي إلى السادس الإعدادي</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_leaderboard">الترتيب</string>
+    <string name="nav_quizzes">الاختبارات</string>
+    <string name="nav_results">النتائج</string>
+    <string name="nav_books">الكتب</string>
+    <string name="state_loading">جارٍ تحميل المحتوى التعليمي...</string>
+    <string name="state_empty_title">لا توجد بيانات مطابقة</string>
+    <string name="state_empty_desc">جرّب تغيير معايير التصفية أو اختيار مادة أخرى.</string>
+    <string name="state_offline_title">انقطع الاتصال بالإنترنت</string>
+    <string name="state_offline_desc">تم تفعيل وضع التصفح المحلي للكتب والفهارس المحفوظة.</string>
+    <string name="state_error_title">تعذر الاتصال بالخادم</string>
+    <string name="state_error_desc">حدث خطأ أثناء مزامنة البيانات. يمكنك إعادة المحاولة أو المتابعة محلياً.</string>
+    <string name="state_unavailable_title">المحتوى التفاعلي غير متوفر بعد</string>
+    <string name="state_unavailable_desc">ورقة الامتحان الأصلية موثقة ومتاحة للمعاينة، بينما النص التفاعلي للأسئلة قيد المعالجة (OCR) التزاماً بعدم اختلاق أي إجابات.</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_back">رجوع</string>
+</resources>

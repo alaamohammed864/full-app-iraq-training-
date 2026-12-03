@@ -1,0 +1,8 @@
+{
+  "backup_file": "iraqi_edu_backup_20261203T071810Z.db.gz",
+  "path": "/app/applet/backend/backups_test/iraqi_edu_backup_20261203T071810Z.db.gz",
+  "sha256": "a49ba6a34b05414d4d0020b9cb0546d3f9b7dbede49ba6dfb8077ebd6a134aa0",
+  "size_bytes": 15628,
+  "integrity_check": "ok",
+  "created_at": "2026-12-03T07:18:10.456897+00:00"
+}

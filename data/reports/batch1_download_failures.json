@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-03T10:48:55.621904+00:00",
+  "total_failures": 16,
+  "items": [
+    {
+      "source": "textbooks_catalog",
+      "id": "TB-G03_INT-GENERAL-03",
+      "url": "https://drive.google.com/uc?export=download&id=18L2vHor4ZnRg3bAioFjIrP_OAbfptIom",
+      "reason": "Exceeded size cap (36700160 bytes)"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-arabic1m-fin2023",
+      "url": "https://cdn4.telesco.pe/file/aB2TmCRxPqHdVpCDvtV3_ywvz_GafgvcwP-JOYnS0tCjMy7cB4fF3MW1xBuBFPnciqLPa-tRSth7QqboA8RZ6aMieastAs5qE_Xl_g4iVU1X03FFFQDJ5O1v_h-GY5B5f_H7liXatB7J6J9OJuzKaKD3W36iPSUyvy8RVnZwePxm_OZX5xpk2tCITK90RYO6Q0zqMFL5v28TWv00QT4PLmTVcW80mFcQsaoyjvVq8-wUrDZ1mm8q4fphd4bVP82cy4USoGMdn9JGeKImNgksqfKFRyusqTcjF8MI_Rj_chnKVRXc-D6UQSd1gD6i_wPLocifFWifWe52TB0JCb0U0w.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-english1m-fin2023",
+      "url": "https://cdn4.telesco.pe/file/Zpt4jlD4JQKIcOK9g_d66FwQMAx9OemcqUqbz92nsHVh5d-5FUWC6HB-pkM5x7OqC1k_BTxXtjsDXP18HefU3V5bQrrCBh-9-aEkwfd5hQTU0m2zXpKDPc4IgeiJiO_1CiBy9WYh_sVImO3wctSrO0xHSpm64Z_CPB8Xx1KOc4Tl15qj7b8fYCzKXGUVed0qQZoQjvFwJGPCiZm2UXaw22fgcN2cgW-M7YayirgUwn5S3JJL_ElUYvZ7bJQbhS80W0R0OPS0gGNKVbAQUOFboMW01g--I0XHjHZXEmkW51oiY0gGQcbGoUzEzcMA8jAp1hq4T7THgX4WO_p06V_LnA.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-english2m-fin2023-d1",
+      "url": "https://cdn4.telesco.pe/file/Zpt4jlD4JQKIcOK9g_d66FwQMAx9OemcqUqbz92nsHVh5d-5FUWC6HB-pkM5x7OqC1k_BTxXtjsDXP18HefU3V5bQrrCBh-9-aEkwfd5hQTU0m2zXpKDPc4IgeiJiO_1CiBy9WYh_sVImO3wctSrO0xHSpm64Z_CPB8Xx1KOc4Tl15qj7b8fYCzKXGUVed0qQZoQjvFwJGPCiZm2UXaw22fgcN2cgW-M7YayirgUwn5S3JJL_ElUYvZ7bJQbhS80W0R0OPS0gGNKVbAQUOFboMW01g--I0XHjHZXEmkW51oiY0gGQcbGoUzEzcMA8jAp1hq4T7THgX4WO_p06V_LnA.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math1m-fin2023",
+      "url": "https://cdn4.telesco.pe/file/Nj_t-3AqE_gUaaQ6ymgZOZsTy4-Kr8gwRNwSYJmwl9-TPAGPYtC2tcLouVE9Iyx6vWoCMoEqA9vowncPmtmGbmduFwLBsB3sNqwlMLetL_xZ4L0TKn2cTykbUyM-9DfNkAuSoiezJZCvX3KetToOHzjttsSKY8epjFzja0XXeAXYhJO1IW-tyhSWUzsDQMlRBemLGiA9oKCSuEKCFivwyR2x5fwh4G_mYW0sPpjvdEUYPLs9LYxcTVokxAnfVFjoEGmMcdITL3wnWygwxB2C2r66lgJ6c7fsdeimFfZRHb6f57AMYCP8fs5kyb9Kj4IDAhxu5-gfcGgMxoVeNjBohA.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math1m-fin2023",
+      "url": "https://cdn4.telesco.pe/file/gELQ4TvuW2ONWlk_YDRUt9Wus3t7lp-dGljhNSPl-DOFElbh3ioHJ8DR0h3wpIiWcxTXNA2ICKA_DfqLYkEZYMiIIa9HUIP4YZLwUBOjxUoIcCBmKFzBnJVCZXnO55Q-sf0uCCYYGl6P565rSLoTgJUzs3_oE9nu9pbgDC0DXZl7_fZs0B4_yw5T1iBmY7hZzj1LPxFMLU_rC80Bbmgs2LBFAI0mTCay2058X_pbH2io5KYVqwVJ0dwidFc_YDqLRWniM-lNHBgacOWVUyZo3TDtw2jFS9rg9nEduuByQkHsM0JClzVjVRDt1ojjzHu0abIa9_SyJgXaPAVz_vNmVg.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math1m-fin2023",
+      "url": "https://cdn4.telesco.pe/file/aN_riuPmO9MJQNpHU4oV7F9VG3gJOAMcJBSdXsig18nkvX4LhMb9_ZC6G_FotFBqImWY_4glv3fhOP2v4lyrWhBd8O3cV-XdXdV-1vpS35FRgYqtJuO28Red5eOaLFFDjNkenFHdHaKHi7lQw-zvwQWn0sC0wqUOJEtgfKHtYSPUvBTz9NkWN4_gjKdniREXY1XjDVih5R190i0B7h6n7sxqgI-crV8O0xcEoc_-vbJnbcIFyM5nPKWqQNLr0NAIzCKCqOW7xyJ8RGv26uouMcOqY1qda2wL23zKfakKtrSkztcjUbpljdysgQXBR79cBo2-V23_PQq_-ISQObcycg.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math1m-fin2023-2",
+      "url": "https://cdn4.telesco.pe/file/aN_riuPmO9MJQNpHU4oV7F9VG3gJOAMcJBSdXsig18nkvX4LhMb9_ZC6G_FotFBqImWY_4glv3fhOP2v4lyrWhBd8O3cV-XdXdV-1vpS35FRgYqtJuO28Red5eOaLFFDjNkenFHdHaKHi7lQw-zvwQWn0sC0wqUOJEtgfKHtYSPUvBTz9NkWN4_gjKdniREXY1XjDVih5R190i0B7h6n7sxqgI-crV8O0xcEoc_-vbJnbcIFyM5nPKWqQNLr0NAIzCKCqOW7xyJ8RGv26uouMcOqY1qda2wL23zKfakKtrSkztcjUbpljdysgQXBR79cBo2-V23_PQq_-ISQObcycg.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math1m-fin2023-2",
+      "url": "https://cdn4.telesco.pe/file/gELQ4TvuW2ONWlk_YDRUt9Wus3t7lp-dGljhNSPl-DOFElbh3ioHJ8DR0h3wpIiWcxTXNA2ICKA_DfqLYkEZYMiIIa9HUIP4YZLwUBOjxUoIcCBmKFzBnJVCZXnO55Q-sf0uCCYYGl6P565rSLoTgJUzs3_oE9nu9pbgDC0DXZl7_fZs0B4_yw5T1iBmY7hZzj1LPxFMLU_rC80Bbmgs2LBFAI0mTCay2058X_pbH2io5KYVqwVJ0dwidFc_YDqLRWniM-lNHBgacOWVUyZo3TDtw2jFS9rg9nEduuByQkHsM0JClzVjVRDt1ojjzHu0abIa9_SyJgXaPAVz_vNmVg.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math1m-fin2023-2",
+      "url": "https://cdn4.telesco.pe/file/Nj_t-3AqE_gUaaQ6ymgZOZsTy4-Kr8gwRNwSYJmwl9-TPAGPYtC2tcLouVE9Iyx6vWoCMoEqA9vowncPmtmGbmduFwLBsB3sNqwlMLetL_xZ4L0TKn2cTykbUyM-9DfNkAuSoiezJZCvX3KetToOHzjttsSKY8epjFzja0XXeAXYhJO1IW-tyhSWUzsDQMlRBemLGiA9oKCSuEKCFivwyR2x5fwh4G_mYW0sPpjvdEUYPLs9LYxcTVokxAnfVFjoEGmMcdITL3wnWygwxB2C2r66lgJ6c7fsdeimFfZRHb6f57AMYCP8fs5kyb9Kj4IDAhxu5-gfcGgMxoVeNjBohA.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math2m-fin2023-d1",
+      "url": "https://cdn4.telesco.pe/file/aN_riuPmO9MJQNpHU4oV7F9VG3gJOAMcJBSdXsig18nkvX4LhMb9_ZC6G_FotFBqImWY_4glv3fhOP2v4lyrWhBd8O3cV-XdXdV-1vpS35FRgYqtJuO28Red5eOaLFFDjNkenFHdHaKHi7lQw-zvwQWn0sC0wqUOJEtgfKHtYSPUvBTz9NkWN4_gjKdniREXY1XjDVih5R190i0B7h6n7sxqgI-crV8O0xcEoc_-vbJnbcIFyM5nPKWqQNLr0NAIzCKCqOW7xyJ8RGv26uouMcOqY1qda2wL23zKfakKtrSkztcjUbpljdysgQXBR79cBo2-V23_PQq_-ISQObcycg.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math2m-fin2023-d1",
+      "url": "https://cdn4.telesco.pe/file/gELQ4TvuW2ONWlk_YDRUt9Wus3t7lp-dGljhNSPl-DOFElbh3ioHJ8DR0h3wpIiWcxTXNA2ICKA_DfqLYkEZYMiIIa9HUIP4YZLwUBOjxUoIcCBmKFzBnJVCZXnO55Q-sf0uCCYYGl6P565rSLoTgJUzs3_oE9nu9pbgDC0DXZl7_fZs0B4_yw5T1iBmY7hZzj1LPxFMLU_rC80Bbmgs2LBFAI0mTCay2058X_pbH2io5KYVqwVJ0dwidFc_YDqLRWniM-lNHBgacOWVUyZo3TDtw2jFS9rg9nEduuByQkHsM0JClzVjVRDt1ojjzHu0abIa9_SyJgXaPAVz_vNmVg.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-sociology4l-fin2023-d1",
+      "url": "https://cdn4.telesco.pe/file/KPrIfwq-TL-qw2AKxVrsQY8v111tzBb8UKEGVx4SN8OeucB9h3OKqXnWeNKuSMrIwWZzIdD7fA6uDuLElm81xfCkqXTpXQSoJaGPe-hCOO5eduRA0gC3mHKRRrtmSQeJ81WkZf38KQlSAB_pcBAT1QwRPvubEdMj7cZncEV12KuCZDga9nE4696ZYYPOiP9U3YO24TRRpwulbO2njgtVMjJ2T4zY6TQ87C8jBMsXi2LecVnfp_SLiq4Obn0mGax0JhnTIa1zyodF-INgf6LKq2YlbPErEhV4FhS_MSlUtEXsumc61gji_fuv9OEI3Wgog1zs2Q-EfyUMECXILRIMDQ.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-islamic6sl-mid2020",
+      "url": "https://mlazemna.com/wp-content/uploads/2022/02/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A.jpg",
+      "reason": "HTTP 403: Forbidden"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math6l-mid2021",
+      "url": "https://mlazemna.com/wp-content/uploads/2021/04/%D8%A7%D8%AF%D8%A8%D9%8A.jpg",
+      "reason": "HTTP 403: Forbidden"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math6l-mid2021",
+      "url": "https://iraqedu.net/wp-content/uploads/2024/09/2022-د2-2.jpg",
+      "reason": "UnicodeEncodeError: 'ascii' codec can't encode character '\\u062f' in position 37: ordinal not in range(128)"
+    }
+  ]
+}

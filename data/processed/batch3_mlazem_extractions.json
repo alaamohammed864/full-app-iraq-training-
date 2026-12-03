@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-03T14:52:12.539886+00:00",
+  "items": [
+    {
+      "grade_code": "G06_PRI",
+      "subject_code": "ARABIC",
+      "subject_label": "ملزمة العربي ملزمة العربي الجديدة",
+      "source_page_url": "https://ar6pr.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=10P6vcGDb9qh8gCiJQjSsr5H_-_OgLpSJ",
+      "local_path": "data/archive/PRIMARY/G06_PRI/ARABIC/2026/MLAZEM_SUMMARY/MLZ-G06_PRI-ar6pr.pdf",
+      "size_bytes": 10756823,
+      "sha256": "0ce7a19dea5cf40e6d7b3aba314743892447c5a0a295a79cb1a1908f63ac8654",
+      "page_count": 62,
+      "classification": "مصدر غير رسمي يحتاج مراجعة"
+    },
+    {
+      "grade_code": "G01_INT",
+      "subject_code": "ARABIC",
+      "subject_label": "ملزمة العربي ملزمة العربي الجديدة",
+      "source_page_url": "https://ar1sc.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1JsLBMUzmmMOmPqxH2r6q80q-QyZnT9o8",
+      "local_path": "data/archive/INTERMEDIATE/G01_INT/ARABIC/2026/MLAZEM_SUMMARY/MLZ-G01_INT-ar1sc.pdf",
+      "size_bytes": 3593649,
+      "sha256": "ed14a7059dc00d023b7ab6a9c9715faeb623e70422c605c4bd13c4cc2778eb1c",
+      "page_count": 65,
+      "classification": "مصدر غير رسمي يحتاج مراجعة"
+    },
+    {
+      "grade_code": "G02_INT",
+      "subject_code": "ARABIC",
+      "subject_label": "ملزمة العربي ملزمة العربي الجديدة",
+      "source_page_url": "https://ar2sc.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1C2uQlA3zdQEBW8tRB4ADintXWPyCqOpy",
+      "local_path": "data/archive/INTERMEDIATE/G02_INT/ARABIC/2026/MLAZEM_SUMMARY/MLZ-G02_INT-ar2sc.pdf",
+      "size_bytes": 4545571,
+      "sha256": "42b4602a9606159154eec35d540aeb942ed303837b276ba5ce881508d9c69cb4",
+      "page_count": 78,
+      "classification": "مصدر غير رسمي يحتاج مراجعة"
+    },
+    {
+      "grade_code": "G02_INT",
+      "subject_code": "ENGLISH",
+      "subject_label": "ملزمة الانكليزي ملزمة الانكليزي الجديدة",
+      "source_page_url": "https://en2sc.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1Oz4fdysuUoEgvLPlUAFaf-xr7GHd0GlF",
+      "local_path": "data/archive/INTERMEDIATE/G02_INT/ENGLISH/2026/MLAZEM_SUMMARY/MLZ-G02_INT-en2sc.pdf",
+      "size_bytes": 4400890,
+      "sha256": "45633be5b372313b2fcb5c110547568e9b22b74511ae4de0204eed2d8299c018",
+      "page_count": 97,
+      "classification": "مصدر غير رسمي يحتاج مراجعة"
+    },
+    {
+      "grade_code": "G04_PRE",
+      "subject_code": "ARABIC",
+      "subject_label": "ملزمة العربي ملزمة العربي الجديدة",
+      "source_page_url": "https://ar4al.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1Qt8OM4TSDkWZBf5hgjxCPeaWwVzlMEHV",
+      "local_path": "data/archive/PREPARATORY/G04_PRE/ARABIC/2026/MLAZEM_SUMMARY/MLZ-G04_PRE-ar4al.pdf",
+      "size_bytes": 6597201,
+      "sha256": "ac376cbb845bea6548b3ea143ff731035273b1abf52d96d4f3e93ff630274e24",
+      "page_count": 116,
+      "classification": "مصدر غير رسمي يحتاج مراجعة"
+    },
+    {
+      "grade_code": "G04_PRE",
+      "subject_code": "ENGLISH",
+      "subject_label": "ملزمة الانكليزي ملزمة الانكليزي الجديدة",
+      "source_page_url": "https://en4al.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1tDqkLRyCH-xmiUfKoRr3Uh39lCZjtjbp",
+      "local_path": "data/archive/PREPARATORY/G04_PRE/ENGLISH/2026/MLAZEM_SUMMARY/MLZ-G04_PRE-en4al.pdf",
+      "size_bytes": 16250329,
+      "sha256": "26d9dc31ac932d91bf582d480751b5c428fe4a3257cddd812d16fdf583a90c10",
+      "page_count": 149,
+      "classification": "مصدر غير رسمي يحتاج مراجعة"
+    },
+    {
+      "grade_code": "G05_PRE",
+      "subject_code": "ARABIC",
+      "subject_label": "ملزمة العربي ملزمة العربي الجديدة",
+      "source_page_url": "https://ar5al.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1_51oCJWTWyT3H28J9M2nP7C-UmI1PrxM",
+      "local_path": "data/archive/PREPARATORY/G05_PRE/ARABIC/2026/MLAZEM_SUMMARY/MLZ-G05_PRE-ar5al.pdf",
+      "size_bytes": 6682181,
+      "sha256": "92c94d0b5bb5f0ba490553b4c86e888cce5c7ba411390a2b45bbb1c0ee047f55",
+      "page_count": 87,
+      "classification": "مصدر غير رسمي يحتاج مراجعة"
+    },
+    {
+      "grade_code": "G05_PRE",
+      "subject_code": "ENGLISH",
+      "subject_label": "ملزمة الانكليزي ملزمة الانكليزي الجديدة",
+      "source_page_url": "https://en5al.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1xQgxCz7vYQ0WC74PXE-MP3ad73u4W1Zr",
+      "local_path": "data/archive/PREPARATORY/G05_PRE/ENGLISH/2026/MLAZEM_SUMMARY/MLZ-G05_PRE-en5al.pdf",
+      "size_bytes": 2119986,
+      "sha256": "7145cc46569666dabe3b7f859bf7541e4c027ba112f432cdb9d43d0e29d88cb8",
+      "page_count": 74,
+      "classification": "مصدر غير رسمي يحتاج مراجعة"
+    },
+    {
+      "grade_code": "G06_PRE",
+      "subject_code": "ARABIC",
+      "subject_label": "ملزمة العربي ملزمة العربي الجديدة",
+      "source_page_url": "https://ar6al.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1KyYaklfXnYX6s_eBFfI14kphcWLyeIB_",
+      "local_path": "data/archive/PREPARATORY/G06_PRE/ARABIC/2026/MLAZEM_SUMMARY/MLZ-G06_PRE-ar6al.pdf",
+      "size_bytes": 2845944,
+      "sha256": "20a18ba49aafe970fde0694d78d25fb8199a749b33c1f1ab5f110284f7287afb",
+      "page_count": 89,
+      "classification": "مصدر غير رسمي يحتاج مراجعة"
+    }
+  ]
+}

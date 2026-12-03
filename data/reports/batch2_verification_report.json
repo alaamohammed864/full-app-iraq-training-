@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-03T12:30:50.462432+00:00",
+  "batch": "BATCH_2",
+  "batch2_attempted": {
+    "remaining_unique_textbooks": 72,
+    "exam_and_solution_papers": 95,
+    "exam_page_urls": 294,
+    "mlazem_pages": 7
+  },
+  "batch2_results": {
+    "textbooks_downloaded_this_batch": 71,
+    "textbooks_shared_reconciled": 13,
+    "chapters_inserted_this_batch": 249,
+    "exam_papers_downloaded_this_batch": 94,
+    "exam_pages_downloaded_this_batch": 284,
+    "mlazem_pdfs_downloaded_this_batch": 6,
+    "ocr_jobs_added_this_batch": 215,
+    "failures_logged": 14
+  },
+  "cumulative_archive_on_disk": {
+    "total_files_in_data_archive": 505,
+    "total_pdfs_in_data_archive": 97,
+    "total_images_in_data_archive": 408
+  },
+  "database_verified_counts": {
+    "textbooks_catalog_rows": 107,
+    "textbooks_verified_on_disk": 105,
+    "textbook_chapters_extracted": 298,
+    "exams_catalog_rows": 2509,
+    "ocr_jobs_total": 324,
+    "ocr_jobs_needs_review": 324,
+    "questions_extracted": 0,
+    "answers_count": 0,
+    "questions_published": 0
+  }
+}

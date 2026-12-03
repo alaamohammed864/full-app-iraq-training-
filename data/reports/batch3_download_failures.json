@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-03T14:52:12.540243+00:00",
+  "total_failures": 13,
+  "items": [
+    {
+      "source": "textbooks_catalog",
+      "id": "TB-G06_PRE-SCIENTIFIC-04",
+      "url": "https://enab6al.haltaelam.com/",
+      "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "source": "iraqedu.net",
+      "id": "IQE-70003",
+      "url": "https://iraqedu.net/%d8%a7%d8%b3%d8%a6%d9%84%d8%a9-%d9%83%d9%8a%d9%85%d9%8a%d8%a7%d8%a1-%d8%af%d9%88%d8%b1-%d8%ab%d8%a7%d9%84%d8%ab-%d8%ab%d8%a7%d9%84%d8%ab-%d9%85%d8%aa%d9%88%d8%b3%d8%b7-2017/",
+      "reason": "Direct files gated behind Telegram bot (no direct article media)"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-sociology4l-fin2023-d1",
+      "url": "https://cdn4.telesco.pe/file/KPrIfwq-TL-qw2AKxVrsQY8v111tzBb8UKEGVx4SN8OeucB9h3OKqXnWeNKuSMrIwWZzIdD7fA6uDuLElm81xfCkqXTpXQSoJaGPe-hCOO5eduRA0gC3mHKRRrtmSQeJ81WkZf38KQlSAB_pcBAT1QwRPvubEdMj7cZncEV12KuCZDga9nE4696ZYYPOiP9U3YO24TRRpwulbO2njgtVMjJ2T4zY6TQ87C8jBMsXi2LecVnfp_SLiq4Obn0mGax0JhnTIa1zyodF-INgf6LKq2YlbPErEhV4FhS_MSlUtEXsumc61gji_fuv9OEI3Wgog1zs2Q-EfyUMECXILRIMDQ.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-arabic1m-mid2021",
+      "url": "https://cdn4.telesco.pe/file/aB2TmCRxPqHdVpCDvtV3_ywvz_GafgvcwP-JOYnS0tCjMy7cB4fF3MW1xBuBFPnciqLPa-tRSth7QqboA8RZ6aMieastAs5qE_Xl_g4iVU1X03FFFQDJ5O1v_h-GY5B5f_H7liXatB7J6J9OJuzKaKD3W36iPSUyvy8RVnZwePxm_OZX5xpk2tCITK90RYO6Q0zqMFL5v28TWv00QT4PLmTVcW80mFcQsaoyjvVq8-wUrDZ1mm8q4fphd4bVP82cy4USoGMdn9JGeKImNgksqfKFRyusqTcjF8MI_Rj_chnKVRXc-D6UQSd1gD6i_wPLocifFWifWe52TB0JCb0U0w.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math1m-mid2022",
+      "url": "https://cdn4.telesco.pe/file/gELQ4TvuW2ONWlk_YDRUt9Wus3t7lp-dGljhNSPl-DOFElbh3ioHJ8DR0h3wpIiWcxTXNA2ICKA_DfqLYkEZYMiIIa9HUIP4YZLwUBOjxUoIcCBmKFzBnJVCZXnO55Q-sf0uCCYYGl6P565rSLoTgJUzs3_oE9nu9pbgDC0DXZl7_fZs0B4_yw5T1iBmY7hZzj1LPxFMLU_rC80Bbmgs2LBFAI0mTCay2058X_pbH2io5KYVqwVJ0dwidFc_YDqLRWniM-lNHBgacOWVUyZo3TDtw2jFS9rg9nEduuByQkHsM0JClzVjVRDt1ojjzHu0abIa9_SyJgXaPAVz_vNmVg.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math1m-mid2022",
+      "url": "https://cdn4.telesco.pe/file/aN_riuPmO9MJQNpHU4oV7F9VG3gJOAMcJBSdXsig18nkvX4LhMb9_ZC6G_FotFBqImWY_4glv3fhOP2v4lyrWhBd8O3cV-XdXdV-1vpS35FRgYqtJuO28Red5eOaLFFDjNkenFHdHaKHi7lQw-zvwQWn0sC0wqUOJEtgfKHtYSPUvBTz9NkWN4_gjKdniREXY1XjDVih5R190i0B7h6n7sxqgI-crV8O0xcEoc_-vbJnbcIFyM5nPKWqQNLr0NAIzCKCqOW7xyJ8RGv26uouMcOqY1qda2wL23zKfakKtrSkztcjUbpljdysgQXBR79cBo2-V23_PQq_-ISQObcycg.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-math1m-mid2022",
+      "url": "https://cdn4.telesco.pe/file/Nj_t-3AqE_gUaaQ6ymgZOZsTy4-Kr8gwRNwSYJmwl9-TPAGPYtC2tcLouVE9Iyx6vWoCMoEqA9vowncPmtmGbmduFwLBsB3sNqwlMLetL_xZ4L0TKn2cTykbUyM-9DfNkAuSoiezJZCvX3KetToOHzjttsSKY8epjFzja0XXeAXYhJO1IW-tyhSWUzsDQMlRBemLGiA9oKCSuEKCFivwyR2x5fwh4G_mYW0sPpjvdEUYPLs9LYxcTVokxAnfVFjoEGmMcdITL3wnWygwxB2C2r66lgJ6c7fsdeimFfZRHb6f57AMYCP8fs5kyb9Kj4IDAhxu5-gfcGgMxoVeNjBohA.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — أرشيف الأسئلة (qus.haltaelam.com)",
+      "id": "QUS-social1m-mid2022",
+      "url": "https://cdn4.telesco.pe/file/hrJaygJM4SXU_2eDu8hKnQE2EpAJKWVRkGTkHzC6KNluWXD3aSsrzI8zsf1dpqRRc0U7Wmvky--OynkTxy1jAlXor53qQTtstlOpBqfxUW_9XwtpTORYMJK5tjzOCr6ZqwfUE5uRGcUKWrgpV6tDaC_26fG24WDTZzemV7q7mH5VuzkvrMY0Kt8Za4csKy6wTEbYAExo-lPB6UuunsU0WivsPZRUWcqZuDMYzjDdR6YYwySTHYWporZVKu3u9Gb12q2Phi0rHlj66udfg0KMjH7WZNUtkpWVhF9z6g6cuMImhtpBUz9d03AL5bTG4md39U3tohjqtg8Lg5eZh8kI7Q.jpg",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "source": "طلاب العراق — الملازم والملخصات (mlizm.haltaelam.com)",
+      "id": "https://en6pr.haltaelam.com/",
+      "url": "https://en6pr.haltaelam.com/",
+      "reason": "No Google Drive PDF link found on summary page"
+    },
+    {
+      "source": "طلاب العراق — الملازم والملخصات (mlizm.haltaelam.com)",
+      "id": "https://en1sc.haltaelam.com/",
+      "url": "https://en1sc.haltaelam.com/",
+      "reason": "No Google Drive PDF link found on summary page"
+    },
+    {
+      "source": "طلاب العراق — الملازم والملخصات (mlizm.haltaelam.com)",
+      "id": "https://ar3sc.haltaelam.com/",
+      "url": "https://ar3sc.haltaelam.com/",
+      "reason": "No Google Drive PDF link found on summary page"
+    },
+    {
+      "source": "طلاب العراق — الملازم والملخصات (mlizm.haltaelam.com)",
+      "id": "https://en3sc.haltaelam.com/",
+      "url": "https://en3sc.haltaelam.com/",
+      "reason": "No Google Drive PDF link found on summary page"
+    },
+    {
+      "source": "طلاب العراق — الملازم والملخصات (mlizm.haltaelam.com)",
+      "id": "https://en6al.haltaelam.com/",
+      "url": "https://en6al.haltaelam.com/",
+      "reason": "No Google Drive PDF link found on summary page"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "التعليم العراقي",
+  "description": "منصة التعليم العراقية الشاملة للمناهج والكتب المدرسية والأسئلة الوزارية والحلول النموذجية والاختبارات التفاعلية وتحليل الأداء لجميع الصفوف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

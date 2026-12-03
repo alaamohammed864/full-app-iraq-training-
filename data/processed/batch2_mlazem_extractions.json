@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-03T12:30:50.461585+00:00",
+  "items": [
+    {
+      "grade_code": "G06_PRI",
+      "subject_code": "ISLAMIC",
+      "subject_label": "ملزمة الاسلامية ملزمة الاسلامية الجديدة",
+      "source_name": "طلاب العراق — الملازم والملخصات (mlizm.haltaelam.com)",
+      "source_page_url": "https://is6pr.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1bxz9WIKuAP3j4D2azyW00XCy4fzDw0UV",
+      "local_path": "data/archive/PRIMARY/G06_PRI/ISLAMIC/2026/MLAZEM_SUMMARY/MLZ-G06_PRI-is6pr.pdf",
+      "size_bytes": 9690891,
+      "sha256": "2eefd692575d4af83630f518d1faba500bb0c2fb8896ffa9900a40d60102a9eb",
+      "page_count": 48,
+      "classification": "مصدر غير رسمي يحتاج مراجعة",
+      "selectable_text_lines_p1_5": 0
+    },
+    {
+      "grade_code": "G01_INT",
+      "subject_code": "ISLAMIC",
+      "subject_label": "ملزمة الاسلامية ملزمة الاسلامية الجديدة",
+      "source_name": "طلاب العراق — الملازم والملخصات (mlizm.haltaelam.com)",
+      "source_page_url": "https://is1sc.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1k1He2EAa4Zpx1QyX6UDqeEyXH1RdGe9L",
+      "local_path": "data/archive/INTERMEDIATE/G01_INT/ISLAMIC/2026/MLAZEM_SUMMARY/MLZ-G01_INT-is1sc.pdf",
+      "size_bytes": 4585351,
+      "sha256": "d3d7feb9b49d72f51e07af56082a28e557cb3d66cbbbbf9a916d173be01a0fab",
+      "page_count": 51,
+      "classification": "مصدر غير رسمي يحتاج مراجعة",
+      "selectable_text_lines_p1_5": 47
+    },
+    {
+      "grade_code": "G02_INT",
+      "subject_code": "ISLAMIC",
+      "subject_label": "ملزمة الاسلامية ملزمة الاسلامية الجديدة",
+      "source_name": "طلاب العراق — الملازم والملخصات (mlizm.haltaelam.com)",
+      "source_page_url": "https://is2sc.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1K5S_ZfIeH9jEGgAe0CbpdhQ80K1mWGox",
+      "local_path": "data/archive/INTERMEDIATE/G02_INT/ISLAMIC/2026/MLAZEM_SUMMARY/MLZ-G02_INT-is2sc.pdf",
+      "size_bytes": 18538226,
+      "sha256": "b768b7eeeaf4bbf6bc05b1363fcbe90ab5cc3ac9d22015624b8eab976db2ebc0",
+      "page_count": 66,
+      "classification": "مصدر غير رسمي يحتاج مراجعة",
+      "selectable_text_lines_p1_5": 0
+    },
+    {
+      "grade_code": "G04_PRE",
+      "subject_code": "ISLAMIC",
+      "subject_label": "ملزمة الاسلامية ملزمة الاسلامية الجديدة",
+      "source_name": "طلاب العراق — الملازم والملخصات (mlizm.haltaelam.com)",
+      "source_page_url": "https://is4al.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=12YRckxMwnOR9H0TQ4U46iTa2Lrs9ckFf",
+      "local_path": "data/archive/PREPARATORY/G04_PRE/ISLAMIC/2026/MLAZEM_SUMMARY/MLZ-G04_PRE-is4al.pdf",
+      "size_bytes": 7120286,
+      "sha256": "0950bae37052c88a82fc7218c9448abe9619822193ae759fef9ed189fb71d014",
+      "page_count": 33,
+      "classification": "مصدر غير رسمي يحتاج مراجعة",
+      "selectable_text_lines_p1_5": 35
+    },
+    {
+      "grade_code": "G05_PRE",
+      "subject_code": "ISLAMIC",
+      "subject_label": "ملزمة الاسلامية ملزمة الاسلامية الجديدة",
+      "source_name": "طلاب العراق — الملازم والملخصات (mlizm.haltaelam.com)",
+      "source_page_url": "https://is5al.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1DwTfLeAUTJdd8mVDaW7Z_b4vAQ_KlFfy",
+      "local_path": "data/archive/PREPARATORY/G05_PRE/ISLAMIC/2026/MLAZEM_SUMMARY/MLZ-G05_PRE-is5al.pdf",
+      "size_bytes": 13131743,
+      "sha256": "72100425c270414b12afdea8ca19ba76edc0e903ca49282c597d792142fb238b",
+      "page_count": 66,
+      "classification": "مصدر غير رسمي يحتاج مراجعة",
+      "selectable_text_lines_p1_5": 0
+    },
+    {
+      "grade_code": "G06_PRE",
+      "subject_code": "ISLAMIC",
+      "subject_label": "ملزمة الاسلامية ملزمة الاسلامية الجديدة",
+      "source_name": "طلاب العراق — الملازم والملخصات (mlizm.haltaelam.com)",
+      "source_page_url": "https://is6al.haltaelam.com/",
+      "download_url": "https://drive.google.com/uc?export=download&id=1mOOOTgkBC7c8-t_ZZHkzCYH3v6Jk9jaE",
+      "local_path": "data/archive/PREPARATORY/G06_PRE/ISLAMIC/2026/MLAZEM_SUMMARY/MLZ-G06_PRE-is6al.pdf",
+      "size_bytes": 14827151,
+      "sha256": "24dda561d0377df452abbdef2c25fefa396a08e5b639fae14fc9bc948e43d382",
+      "page_count": 144,
+      "classification": "مصدر غير رسمي يحتاج مراجعة",
+      "selectable_text_lines_p1_5": 1
+    }
+  ]
+}

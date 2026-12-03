@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-03T10:48:55.622741+00:00",
+  "batch": "BATCH_1",
+  "catalog_records_found": {
+    "textbooks_catalog": 107,
+    "qus_exams_catalog": 731,
+    "aselatna_ministerial": 353,
+    "iraqedu_ministerial_with_solutions": 1292
+  },
+  "batch1_attempted": {
+    "textbooks_attempted": 21,
+    "exam_papers_attempted": 42,
+    "exam_page_urls_attempted": 144
+  },
+  "batch1_downloaded_on_disk": {
+    "textbooks_downloaded_this_batch": 20,
+    "exam_papers_downloaded_this_batch": 41,
+    "exam_page_files_downloaded_this_batch": 129,
+    "duplicate_files_detected_by_sha256": 21,
+    "failures_logged": 16,
+    "cleared_stale_missing_textbook_paths": 8,
+    "chapters_inserted_from_pdf": 49,
+    "ocr_jobs_enqueued_and_audited": 109
+  },
+  "database_verified_counts": {
+    "textbooks_catalog_rows": 107,
+    "textbooks_verified_on_disk": 21,
+    "textbook_chapters_extracted": 49,
+    "exams_catalog_rows": 2500,
+    "ocr_jobs_total": 109,
+    "ocr_jobs_needs_review": 109,
+    "questions_extracted": 0,
+    "answers_count": 0,
+    "questions_published": 0
+  },
+  "tooling_capabilities": {
+    "internet_https": true,
+    "database_engine": "SQLite (backend/db/iraqi_education.db — PostgreSQL/psql not present in project)",
+    "pdf_extractor": "Ghostscript txtwrite (/usr/bin/gs)",
+    "image_ocr_engine": "NOT_INSTALLED (tesseract binary missing; images verified for SHA-256 + dimensions and queued as NEEDS_REVIEW)"
+  }
+}

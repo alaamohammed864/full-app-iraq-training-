@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="datastore" />
+        <exclude domain="database" path="iraqi_edu_room_db" />
+        <exclude domain="database" path="iraqi_edu_room_db-wal" />
+        <exclude domain="database" path="iraqi_edu_room_db-shm" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="datastore" />
+    </device-transfer>
+</data-extraction-rules>

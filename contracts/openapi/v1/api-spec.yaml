@@ -1,0 +1,631 @@
+openapi: 3.1.0
+info:
+  title: Iraqi Education Platform API
+  version: 1.0.0
+  description: |
+    Unified REST API contract for the Iraqi Education Platform Android & future iOS clients
+    and the RTL Web Admin Control Center.
+    Enforces curriculum provenance, non-fabrication of official model answers (NEEDS_REVIEW gate),
+    and zero PII exposure on public endpoints.
+servers:
+  - url: http://10.0.2.2:8080
+    description: Android Emulator Local Host
+  - url: http://127.0.0.1:8080
+    description: Local Development Server
+security:
+  - {}
+paths:
+  /api/v1/health:
+    get:
+      summary: Database and service health check
+      responses:
+        "200":
+          description: Service status and table counts
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthResponse"
+  /api/v1/catalog/taxonomy:
+    get:
+      summary: Full Iraqi educational stages, grades, branches, subjects, years, and exam rounds
+      responses:
+        "200":
+          description: Taxonomy payload
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/TaxonomyResponse"
+  /api/v1/curricula:
+    get:
+      summary: List versioned curricula filtered by grade, branch, subject, or academic year
+      parameters:
+        - name: grade
+          in: query
+          schema: { type: string }
+        - name: branch
+          in: query
+          schema: { type: string }
+        - name: subject
+          in: query
+          schema: { type: string }
+        - name: year
+          in: query
+          schema: { type: integer }
+      responses:
+        "200":
+          description: Curricula list
+  /api/v1/textbooks:
+    get:
+      summary: List Iraqi curriculum textbooks with source classification and verification level
+      parameters:
+        - name: grade
+          in: query
+          schema: { type: string }
+        - name: branch
+          in: query
+          schema: { type: string }
+        - name: subject
+          in: query
+          schema: { type: string }
+      responses:
+        "200":
+          description: Textbooks list
+  /api/v1/exams:
+    get:
+      summary: List ministerial and school exam papers
+      parameters:
+        - name: grade
+          in: query
+          schema: { type: string }
+        - name: branch
+          in: query
+          schema: { type: string }
+        - name: subject
+          in: query
+          schema: { type: string }
+        - name: year
+          in: query
+          schema: { type: integer }
+        - name: round
+          in: query
+          schema: { type: string }
+      responses:
+        "200":
+          description: Exams list
+  /api/v1/questions/search:
+    get:
+      summary: Search questions using Arabic FTS5 normalization and multi-facet filters
+      parameters:
+        - name: q
+          in: query
+          schema: { type: string }
+        - name: grade
+          in: query
+          schema: { type: string }
+        - name: subject
+          in: query
+          schema: { type: string }
+        - name: question_type
+          in: query
+          schema: { type: string }
+        - name: limit
+          in: query
+          schema: { type: integer, default: 50 }
+      responses:
+        "200":
+          description: Matching questions
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/QuestionListResponse"
+  /api/v1/questions/published:
+    get:
+      summary: Fetch only curated/verified questions ready for student practice sync
+      parameters:
+        - name: grade
+          in: query
+          schema: { type: string }
+        - name: subject
+          in: query
+          schema: { type: string }
+        - name: limit
+          in: query
+          schema: { type: integer, default: 50 }
+      responses:
+        "200":
+          description: Published verified questions
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/QuestionListResponse"
+  /api/v1/auth/register:
+    post:
+      summary: Register a new student account
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/StudentRegisterRequest"
+      responses:
+        "201":
+          description: Registered student token and profile
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AuthResponse"
+        "409":
+          description: Account already exists
+  /api/v1/auth/login:
+    post:
+      summary: Authenticate student or admin user with scrypt verification
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LoginRequest"
+      responses:
+        "200":
+          description: Bearer JWT-like HMAC token and role metadata
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AuthResponse"
+        "401":
+          description: Invalid credentials
+  /api/v1/auth/admin-setup:
+    post:
+      summary: One-time first-run Super Admin claim
+      responses:
+        "201":
+          description: Super Admin provisioned
+        "409":
+          description: Admin already claimed
+  /api/v1/subscriptions/plans:
+    get:
+      summary: List active PLUS subscription plans in IQD
+      responses:
+        "200":
+          description: Subscription plans list
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SubscriptionPlanListResponse"
+  /api/v1/subscriptions/redeem:
+    post:
+      summary: Redeem a prepaid SHA-256 activation code for PLUS access
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [code]
+              properties:
+                code: { type: string, example: "IRQ-ABCD-EF12-3456" }
+      responses:
+        "200":
+          description: Subscription activated
+        "404":
+          description: Invalid or already redeemed code
+  /api/v1/leaderboard:
+    get:
+      summary: Public anonymized Iraqi student leaderboard across 6 academic/regional scopes
+      parameters:
+        - name: scope
+          in: query
+          schema:
+            type: string
+            enum: [IRAQ, GOVERNORATE, STAGE, GRADE, BRANCH, SUBJECT]
+            default: GRADE
+        - name: governorate
+          in: query
+          schema: { type: string }
+        - name: stage
+          in: query
+          schema: { type: string }
+        - name: grade
+          in: query
+          schema: { type: string }
+        - name: branch
+          in: query
+          schema: { type: string }
+        - name: subject
+          in: query
+          schema: { type: string }
+      responses:
+        "200":
+          description: Privacy-safe leaderboard entries separated by academic cohort or weighted fairly
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LeaderboardResponse"
+  /api/v1/competitions:
+    get:
+      summary: List Daily, Weekly, Monthly, Inter-Governorate, and Inter-Grade competitions and aggregates
+      responses:
+        "200":
+          description: Active competitions hub and collective standings
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CompetitionsHubResponse"
+  /api/v1/competitions/join:
+    post:
+      summary: Enroll authenticated student in an active national competition
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [competition_id]
+              properties:
+                competition_id: { type: integer }
+      responses:
+        "200":
+          description: Joined competition
+  /api/v1/student/leaderboard-preferences:
+    post:
+      summary: Update student's leaderboard alias, real-name privacy toggle, and avatar preset
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                display_alias_ar: { type: string }
+                show_real_name: { type: boolean }
+                avatar_key: { type: string }
+      responses:
+        "200":
+          description: Updated public leaderboard preferences
+  /api/v1/student/integrity:
+    get:
+      summary: Retrieve server-verified quiz attempt audit log and held/flagged suspicious cases
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Student attempt audit history and active review cases
+  /api/v1/quizzes/sync:
+    post:
+      summary: Server-verified quiz submission with anti-cheat anomaly checks and idempotency blocking
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/QuizSyncRequest"
+      responses:
+        "201":
+          description: Verified or held quiz session and server-computed points
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/QuizSyncResponse"
+  /api/v1/student/favorites:
+    post:
+      summary: Save favorite textbook, exam, or question for the authenticated student
+      security:
+        - bearerAuth: []
+      responses:
+        "201":
+          description: Saved
+  /api/v1/student/notifications:
+    get:
+      summary: Fetch student notifications
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Notifications list
+  /api/v1/student/notifications/read:
+    post:
+      summary: Mark notification(s) as read
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Marked read
+  /api/v1/student/chats:
+    get:
+      summary: Fetch student support/study chat messages
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Thread messages
+    post:
+      summary: Send a message from student to support/instructors
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [body_ar]
+              properties:
+                body_ar: { type: string }
+      responses:
+        "201":
+          description: Message delivered
+  /api/v1/student/ocr-jobs:
+    get:
+      summary: View OCR processing status for requested or published exam scans
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: OCR jobs status list
+  /api/v1/student/ocr-requests:
+    post:
+      summary: Request automated OCR digitization for an unextracted exam scan
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                exam_id: { type: integer }
+                source_path: { type: string }
+      responses:
+        "201":
+          description: OCR job queued
+  /api/v1/admin/ocr/jobs:
+    get:
+      summary: Admin view of OCR job queue and extracted drafts
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Admin OCR job list
+  /api/v1/admin/ocr/jobs/enqueue:
+    post:
+      summary: Enqueue an exam scan image or PDF for OCR extraction
+      security:
+        - bearerAuth: []
+      responses:
+        "201":
+          description: Enqueued OCR job
+  /api/v1/admin/ocr/jobs/run-batch:
+    post:
+      summary: Process queued OCR jobs into NEEDS_REVIEW drafts
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Batch execution results
+  /api/v1/admin/ocr/jobs/{job_id}/promote:
+    post:
+      summary: Promote an OCR draft into Questions + ContentWorkflowItems strictly as NEEDS_REVIEW
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: job_id
+          in: path
+          required: true
+          schema: { type: integer }
+      responses:
+        "201":
+          description: Draft question created for editorial review
+  /api/v1/admin/leaderboard/suspicious:
+    get:
+      summary: List flagged suspicious quiz attempts pending moderation
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: status
+          in: query
+          schema: { type: string, enum: [PENDING_REVIEW, APPROVED, REJECTED] }
+      responses:
+        "200":
+          description: Suspicious cases queue
+  /api/v1/admin/leaderboard/suspicious/{case_id}/review:
+    post:
+      summary: Approve or reject a flagged suspicious leaderboard attempt with full audit logging
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: case_id
+          in: path
+          required: true
+          schema: { type: integer }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [decision]
+              properties:
+                decision: { type: string, enum: [APPROVE, REJECT] }
+                notes_ar: { type: string }
+      responses:
+        "200":
+          description: Suspicious case reviewed and standings updated
+  /api/v1/admin/competitions:
+    get:
+      summary: Admin view of active national competitions and participation metrics
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Competitions hub data
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+  schemas:
+    HealthResponse:
+      type: object
+      properties:
+        status: { type: string }
+        tables_verified: { type: integer }
+        counts:
+          type: object
+          additionalProperties: { type: integer }
+    TaxonomyResponse:
+      type: object
+      properties:
+        stages: { type: array, items: { type: object } }
+        grades: { type: array, items: { type: object } }
+        branches: { type: array, items: { type: object } }
+        subjects: { type: array, items: { type: object } }
+        academic_years: { type: array, items: { type: object } }
+        exam_rounds: { type: array, items: { type: object } }
+    StudentRegisterRequest:
+      type: object
+      required: [password]
+      properties:
+        email: { type: string }
+        phone: { type: string }
+        password: { type: string }
+        full_name_ar: { type: string }
+        governorate_ar: { type: string }
+        grade_code: { type: string }
+        branch_code: { type: string }
+    LoginRequest:
+      type: object
+      required: [password]
+      properties:
+        email: { type: string }
+        phone: { type: string }
+        password: { type: string }
+    AuthResponse:
+      type: object
+      properties:
+        token: { type: string }
+        user_id: { type: integer }
+        role: { type: string }
+        display_name_ar: { type: string }
+        admin_id: { type: ["integer", "null"] }
+        admin_role: { type: ["string", "null"] }
+    QuestionListResponse:
+      type: object
+      properties:
+        count: { type: integer }
+        items:
+          type: array
+          items:
+            type: object
+            properties:
+              id: { type: integer }
+              question_type: { type: string }
+              question_text_ar: { type: string }
+              verification_level: { type: string }
+              answer_text_ar: { type: ["string", "null"] }
+              is_official_model_answer: { type: ["integer", "null"] }
+    SubscriptionPlanListResponse:
+      type: object
+      properties:
+        items:
+          type: array
+          items:
+            type: object
+            properties:
+              plan_code: { type: string }
+              title_ar: { type: string }
+              duration_days: { type: integer }
+              price_iqd: { type: integer }
+    LeaderboardResponse:
+      type: object
+      properties:
+        scope: { type: string }
+        cohort_key: { type: string }
+        fairness_rule_ar: { type: string }
+        is_cross_grade_weighted: { type: boolean }
+        governorate: { type: ["string", "null"] }
+        grade: { type: ["string", "null"] }
+        branch: { type: ["string", "null"] }
+        subject: { type: ["string", "null"] }
+        items:
+          type: array
+          items:
+            type: object
+            properties:
+              user_id: { type: integer }
+              rank_position: { type: integer }
+              display_name_ar: { type: string }
+              avatar_key: { type: string }
+              governorate_ar: { type: string }
+              stage_code: { type: string }
+              grade_code: { type: string }
+              grade_ar: { type: string }
+              branch_code: { type: string }
+              branch_ar: { type: string }
+              subject_code: { type: string }
+              raw_points: { type: integer }
+              total_points: { type: integer }
+              accuracy_percent: { type: number }
+              quizzes_completed: { type: integer }
+              streak_days: { type: integer }
+              suspicion_status: { type: string }
+    CompetitionsHubResponse:
+      type: object
+      properties:
+        competitions:
+          type: array
+          items: { type: object }
+        inter_governorates:
+          type: array
+          items: { type: object }
+        inter_grades:
+          type: array
+          items: { type: object }
+    QuizSyncRequest:
+      type: object
+      required: [grade_code, branch_code, total_questions]
+      properties:
+        mode: { type: string }
+        grade_code: { type: string }
+        branch_code: { type: string }
+        subject_code: { type: string }
+        difficulty_tier: { type: string, enum: [EASY, MEDIUM, HARD, MINISTERIAL] }
+        quiz_fingerprint: { type: string }
+        attempt_idempotency_key: { type: string }
+        total_questions: { type: integer }
+        correct_count: { type: integer }
+        wrong_count: { type: integer }
+        skipped_count: { type: integer }
+        score_percent: { type: number }
+        points_earned: { type: integer }
+        duration_sec: { type: integer }
+        is_ranked: { type: boolean }
+        device_id: { type: string }
+        app_version: { type: string }
+        answers:
+          type: array
+          items: { type: object }
+    QuizSyncResponse:
+      type: object
+      properties:
+        quiz_session_id: { type: ["integer", "null"] }
+        quiz_result_id: { type: ["integer", "null"] }
+        audit_id: { type: ["integer", "null"] }
+        total_points: { type: integer }
+        streak_days: { type: integer }
+        points_awarded: { type: integer }
+        server_computed_points: { type: integer }
+        verification_status: { type: string }
+        duplicate_blocked: { type: boolean }
+        anomaly_flags:
+          type: array
+          items: { type: string }
+        notice_ar: { type: string }
